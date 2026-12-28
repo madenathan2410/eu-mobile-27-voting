@@ -1,0 +1,20 @@
+{
+  "name": "eu-mobile-27-voting",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone voting website for EU Mobile 27 with one-vote-per-IP enforcement and public live results.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "dotenv": "^16.6.1"
+  }
+}
