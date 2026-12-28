@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1020">
+  <meta name="description" content="Voting resmi Penghargaan EU Mobile 27. Pilih kreator favorit Indonesia dan Internasional.">
+  <title>EU Mobile 27™ — Official Voting</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="#home" aria-label="EU Mobile 27 Home"><span class="brand-mark">EU</span><span>EU MOBILE <b>27™</b></span></a>
+    <nav><a href="#vote">Voting</a><a href="#results">Live Results</a></nav>
+    <span class="live-pill"><i></i> LIVE VOTING</span>
+  </header>
+
+  <main id="home" class="wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE COMMUNITY CHOICE AWARDS</p>
+        <h1>EU MOBILE<br><span>AWARDS 27</span></h1>
+        <p class="hero-text">Your vote. Your champions. Pilih kreator terbaik pilihanmu dari Indonesia dan seluruh dunia.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#vote">CAST YOUR VOTE <span>↗</span></a><a class="text-link" href="#results">Lihat hasil voting ↓</a></div>
+        <p class="hero-note">Satu alamat IP mendapat 2 suara: 1 untuk Indonesia dan 1 untuk International.</p>
+      </div>
+      <div class="hero-art" aria-label="Trophy illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="trophy-glow"></div>
+        <div class="trophy"><div class="cup">★</div><div class="handles"></div><div class="stem"></div><div class="base"></div></div>
+        <div class="art-label"><span>🏆</span><div><b>THE WINNERS</b><small>ARE CHOSEN BY YOU</small></div></div>
+        <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span><span class="spark spark-three">✦</span>
+      </div>
+    </section>
+
+    <section id="vote" class="section-block vote-section">
+      <div class="section-heading"><div><p class="eyebrow">MAKE YOUR CHOICE</p><h2>Cast your <em>vote.</em></h2></div><span class="step-label">01 / VOTING FORM</span></div>
+      <div id="already-voted" class="notice success hidden"><b>Vote sudah tercatat.</b><span>Alamat IP ini telah digunakan untuk voting. Kamu tetap bisa melihat hasil publik di bawah.</span></div>
+      <div id="vote-notice" class="notice hidden" role="alert"></div>
+      <form id="vote-form" class="vote-grid">
+        <article class="vote-card">
+          <div class="card-top"><span class="flag">🇮🇩</span><span class="category-number">CATEGORY 01</span></div>
+          <h3>Indonesia</h3><p class="card-description">Pilih kreator terbaik dari Indonesia.</p>
+          <label for="id-name">Pilih kreator</label><select id="id-name" name="id-name" required><option value="">Memuat daftar kreator…</option></select>
+          <div class="country-fixed"><span>Posisi & negara</span><b id="id-creator-meta">Pilih kreator terlebih dahulu</b></div>
+        </article>
+        <article class="vote-card">
+          <div class="card-top"><span class="flag">🌍</span><span class="category-number">CATEGORY 02</span></div>
+          <h3>International</h3><p class="card-description">Choose the best creator worldwide.</p>
+          <label for="intl-name">Select creator</label><select id="intl-name" name="intl-name" required><option value="">Loading creator list…</option></select>
+          <div class="country-fixed"><span>Position & country</span><b id="intl-creator-meta">Select a creator first</b></div>
+        </article>
+        <div class="submit-row"><p>Satu IP = 2 suara: satu kreator Indonesia + satu kreator International. Kedua pilihan dikirim sekaligus.</p><button class="btn btn-gold submit-btn" type="submit" id="submit-button">SUBMIT MY VOTE <span>↗</span></button></div>
+      </form>
+    </section>
+
+    <section id="results" class="section-block results-section">
+      <div class="section-heading"><div><p class="eyebrow">TRANSPARENT • COMMUNITY POWERED</p><h2>Live <em>leaderboard.</em></h2></div><span class="live-pill"><i></i> UPDATING LIVE</span></div>
+      <p class="results-intro">Semua orang dapat melihat TOP 3 kreator dengan suara terbanyak di setiap kategori. Persentase dihitung dari seluruh suara pada kategori masing-masing.</p>
+      <div class="results-grid">
+        <article class="result-card"><div class="result-card-heading"><div><span class="flag">🇮🇩</span><h3>Indonesia</h3></div><div class="total-votes"><b id="id-total">0</b><small>TOTAL VOTES</small></div></div><div id="id-results" class="rank-list"><p class="empty-state">Belum ada vote. Jadilah yang pertama!</p></div></article>
+        <article class="result-card"><div class="result-card-heading"><div><span class="flag">🌍</span><h3>International</h3></div><div class="total-votes"><b id="intl-total">0</b><small>TOTAL VOTES</small></div></div><div id="intl-results" class="rank-list"><p class="empty-state">No votes yet. Be the first!</p></div></article>
+      </div>
+      <p class="updated-at" id="updated-at">Menunggu data hasil voting…</p>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">EU</span><span>EU MOBILE <b>27™</b></span></a><p>© 2027 EU Mobile 27 Awards. Community voting platform.</p><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
